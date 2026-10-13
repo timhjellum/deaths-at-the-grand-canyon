@@ -1,4 +1,5 @@
 @import "styles/fonts.less";
+@import "styles/footer.less";
 @import "styles/chart-cause.less";
 @import "styles/chart-sex.less";
 @import "styles/chart-age.less";

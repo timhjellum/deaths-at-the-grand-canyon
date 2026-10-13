@@ -4,7 +4,7 @@
 
 .doc-hero {
   height: auto;
-  max-width: 1360px;
+  max-width: var(--max-page-width);
   margin: 0 auto;
   padding: 16px 16px 0;
 
@@ -56,7 +56,7 @@
     em {
       font-style: italic;
       font-weight: 500;
-      color: var(--rust);
+      color: var(--accent-text);
     }
   }
 
@@ -83,8 +83,8 @@
   padding: 5px 12px;
 
   &:hover {
-    color: var(--rust);
-    border-color: var(--rust);
+    color: var(--accent-text);
+    border-color: var(--accent-text);
   }
 }
 
@@ -128,7 +128,7 @@
     font-weight: 600;
   }
   a {
-    color: var(--rust);
+    color: var(--accent-text);
   }
   ul {
     margin: 0 0 12px;
@@ -137,7 +137,7 @@
   li {
     margin-bottom: 6px;
     &::marker {
-      color: var(--rust);
+      color: var(--accent-text);
     }
   }
   dl {
@@ -152,7 +152,7 @@
     font-weight: 600;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    color: var(--rust);
+    color: var(--accent-text);
     padding-top: 4px;
   }
   dd {

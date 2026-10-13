@@ -373,6 +373,7 @@
 
   function buildBarChart(containerId, dim, order, labelFn) {
     var el = document.getElementById(containerId);
+    if (!el) return; // e.g. the Sources chart lives in the footer partial
     el.innerHTML = "";
     var counts = order.map(function (v) {
       return count(dim, v);

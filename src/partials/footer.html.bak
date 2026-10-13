@@ -1,0 +1,21 @@
+<!-- Site footer, shared by every page; webpack.config.js inserts it where a
+     page has the footer placeholder. Edit it here, once. A block wrapped in
+     "only:page.html" and "/only" comments appears on that page only, and the
+     link to the current page gets aria-current="page". -->
+<footer>
+    <div>
+        <img class="avatar rounded-2 avatar-user" src="https://avatars.githubusercontent.com/u/1779518?s=400&amp;u=9b5f7e827337e7b28d1c7ae6e1c603ea9fcb2971&amp;v=4" width="100" height="100" alt="@timhjellum">
+        <p>After spending many years near the Grand Canyon, I developed a deep appreciation for both its beauty and its dangers. An Arizona State University graduate, front-end developer, and UX designer, I also spend much of my free time exploring the American Southwest. This site brings those interests together by documenting incidents connected to this remarkable place.</p>
+    </div>
+    <div>
+        <!-- only:about.html -->
+        <iframe width="300" height="200" frameborder="0" scrolling="no" allowfullscreen src="https://arcg.is/0KnCLX2"></iframe>
+        <!-- /only -->
+        <span>Deaths at the Grand Canyon · <a href="index.html">Register</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a></span>
+        <!-- only:index.html -->
+        <br />
+        <!-- https://github.com/timhjellum/... -->
+        <span>Sources: <div class="bar-list" id="chartStatus"></div></span>
+        <!-- /only -->
+    </div>
+</footer>

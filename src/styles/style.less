@@ -1,4 +1,7 @@
 :root {
+  /* Widest the site gets; every page is centred inside it. On the
+     register this includes the decade sidebar. */
+  --max-page-width: 1280px;
 	--clay: #c97c4b;
 	--sandstone: #d9b77c;
 	--rim: #efe3c8;
@@ -154,8 +157,9 @@
 }
 
 body {
-	--ink: red; // #2b2318;
-	--ink-soft: orange; // #2b2318;
+	/* text colours follow the theme's panel text (were red/orange placeholders) */
+	--ink: var(--panel-label-color); // was: red
+	--ink-soft: var(--text-color); // was: orange
 	--rust: #a6512c;
 	//--panel-color: rgba(42, 34, 28, 1); // #2A221C;
 	// submit btn
@@ -189,11 +193,26 @@ body {
 	--panel-line-color: #2a2b2c;
 	--panel-tile-color: rgba(16, 185, 129, 0.05);
 	--blur-opacity: 0.01;
+	// panel fill + controls (were hard-coded; dark values unchanged)
+	--panel-surface: rgba(42, 34, 28, 1);
+	--accent-text: var(--rust); // rust used as text/borders; light mode lightens it
+	--panel-hover: oklch(0.33 0.0164 58.82);
+	--control-bg: #333;
+	--control-bg-hover: #444;
+	--control-text: #999;
 }
 
 body.light {
-	--ink: blue; // #2b2318;
-	--ink-soft: blueviolet; // #2b2318;
+	/* Light mode: terracotta panels (#93554d) with light text. Text colours
+	   are checked for contrast against #93554d (body text >= 4.5:1). */
+	--panel-surface: #93554d;
+	--accent-text: #ffe2b8; // rust text would be ~1.1:1 on the terracotta panels
+	--panel-hover: #a0625a;
+	--control-bg: rgba(0, 0, 0, 0.18);
+	--control-bg-hover: rgba(0, 0, 0, 0.28);
+	--control-text: #f6e4de;
+	--ink: var(--panel-label-color); // was: blue
+	--ink-soft: var(--text-color); // was: blueviolet
 	--rust: #a6512c;
 	--submit-btn-background-color: var(--rust);
 	--submit-btn-color: #fff;
@@ -203,19 +222,19 @@ body.light {
 	--bg-dark: rgba(89, 52, 52, 1);
 	--bg-light: rgba(31, 18, 18, 1);
 	--background-color: #fafafa;
-	--text-color: #52525b;
-	--panel-background-color: #fff; // transparent;
-	--panel-border-color: rgba(24, 24, 27, 0.08);
+	--text-color: #f6e4de; // was #52525b
+	--panel-background-color: #93554d; // was #fff
+	--panel-border-color: rgba(255, 255, 255, 0.14); // was rgba(24, 24, 27, 0.08)
 	--panel-box-shadow-1: rgba(24, 24, 27, 0.02);
 	--panel-box-shadow-1-y: 3px;
 	--panel-box-shadow-1-blur: 6px;
 	--panel-box-shadow-2: rgba(24, 24, 27, 0.04);
 	--panel-box-shadow-2-y: 2px;
 	--panel-box-shadow-2-blur: 7px;
-	--panel-label-color: #18181b;
-	--panel-icon-color: #18181b;
-	--panel-icon-background-color: rgba(24, 24, 27, 0.04);
-	--panel-icon-border-color: rgba(24, 24, 27, 0.1);
+	--panel-label-color: #fff8f2; // was #18181b
+	--panel-icon-color: #fff8f2; // was #18181b
+	--panel-icon-background-color: rgba(255, 255, 255, 0.1);
+	--panel-icon-border-color: rgba(255, 255, 255, 0.2);
 	--panel-shine-opacity: 0.3;
 	--panel-shine-gradient: conic-gradient(from 225deg at 50% 50%,
 			rgba(16, 185, 129, 0) 0deg,
@@ -223,13 +242,14 @@ body.light {
 			#edfaf6 285deg,
 			#ffffff 345deg,
 			rgba(16, 185, 129, 0) 360deg);
-	--panel-line-color: #e9e9e7;
+	--panel-line-color: rgba(255, 255, 255, 0.18); // was #e9e9e7
 	--panel-tile-color: rgba(16, 185, 129, 0.08);
 	--blur-opacity: 0.1;
 }
 
 .panel {
-	background-color: var(--panel-background-color);
+	background-color: var(--panel-surface);
+	background-color: linear-gradient(171deg,rgba(42, 34, 28, .75) 0%, rgba(42, 34, 28, 1) 20px, rgba(42, 34, 28, 1) 20%, rgba(42, 34, 28, 1) 100%);
 	box-shadow:
 		0px var(--panel-box-shadow-1-y) var(--panel-box-shadow-1-blur) var(--panel-box-shadow-1),
 		0px var(--panel-box-shadow-2-y) var(--panel-box-shadow-2-blur) var(--panel-box-shadow-2),
@@ -303,7 +323,7 @@ body.light {
 	.page-shell {
 		display: grid;
 		grid-template-columns: 100%;
-		max-width: 1360px;
+		max-width: var(--max-page-width);
 		margin: 0 auto;
 
 		.peak-sidebar {
@@ -447,7 +467,7 @@ a {
 	font-size: 1.3rem;
 	text-transform: uppercase;
 	letter-spacing: 0.04em;
-	color: var(--rust);
+	color: var(--accent-text);
 }
 
 .timeline-section .section-head .rule {
@@ -544,7 +564,7 @@ a {
 	font-family: var(--font-mono);
 	font-size: 0.66rem;
 	letter-spacing: 0.02em;
-	color: var(--rust);
+	color: var(--accent-text);
 	opacity: 0.8;
 }
 
@@ -701,8 +721,8 @@ footer {
 .peak-sort-btn {
 	flex: 1;
 	border: 1px solid var(--line);
-	background-color: #333;
-	color: #999; // var(--ink-soft);
+	background-color: var(--control-bg);
+	color: var(--control-text);
 	font-family: inherit;
 	font-size: 10px;
 	font-weight: 600;
@@ -714,14 +734,14 @@ footer {
 }
 
 .peak-sort-btn:hover {
-	background: #444;
+	background: var(--control-bg-hover);
 	color: #fff; // var(--ink);
 	border-color: var(--line-strong);
 }
 
 .peak-sort-btn.is-active {
 	background: var(--rust);
-	//border-color: var(--rust);
+	//border-color: var(--accent-text);
 	color: #fff;
 }
 
@@ -1082,7 +1102,7 @@ footer {
 }
 
 .bar-row.is-active .bar-count {
-	color: var(--rust);
+	color: var(--accent-text);
 	font-weight: 600;
 }
 
@@ -1138,8 +1158,8 @@ footer {
 }
 
 .year-pager-btn:hover:not(:disabled) {
-	border-color: var(--rust);
-	color: var(--rust);
+	border-color: var(--accent-text);
+	color: var(--accent-text);
 }
 
 .year-pager-btn:focus-visible {
@@ -1251,7 +1271,7 @@ footer {
 }
 
 .year-col.is-active .year-bar-value {
-	color: var(--rust);
+	color: var(--accent-text);
 }
 
 .year-label {
@@ -1305,6 +1325,22 @@ footer .src {
 	font-style: normal;
 	font-size: 11.5px;
 	max-width: 52ch;
+}
+
+/* shared footer (src/partials/footer.html): stack it on narrow screens */
+@media (max-width: 700px) {
+	footer {
+		flex-direction: column;
+		align-items: stretch;
+
+		>div:first-child {
+			width: 100%;
+		}
+	}
+
+	footer iframe {
+		max-width: 100%;
+	}
 }
 
 .story-body h3 {
@@ -1507,7 +1543,7 @@ html {
 
 /* Decade sidebar icon (canyon-step glyph) */
 .peak-icon {
-	color: var(--rust);
+	color: var(--accent-text);
 }
 
 .peak-icon path {
@@ -1536,7 +1572,7 @@ td.loc-cell {
 	font-weight: 600;
 	background: none;
 	border: 1px solid var(--line-strong);
-	color: var(--rust);
+	color: var(--accent-text);
 	padding: 3px 10px;
 	border-radius: 20px;
 	cursor: pointer;
@@ -1544,7 +1580,7 @@ td.loc-cell {
 }
 
 .incident-link:hover {
-	border-color: var(--rust);
+	border-color: var(--accent-text);
 }
 
 .story-id {
@@ -1577,8 +1613,8 @@ td.loc-cell {
 }
 
 .show-more-btn:hover {
-	border-color: var(--rust);
-	color: var(--rust);
+	border-color: var(--accent-text);
+	color: var(--accent-text);
 }
 
 .show-more-btn[hidden] {
@@ -1588,7 +1624,8 @@ td.loc-cell {
 .day-night {
 	cursor: pointer;
 	position: absolute;
-	right: 20px;
+	/* top-right corner of the centred page, not of a wide window */
+	right: max(20px, calc((100% - var(--max-page-width)) / 2 + 20px));
 	top: 20px;
 	opacity: 0.3;
 

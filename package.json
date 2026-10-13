@@ -16,8 +16,8 @@
     "workbox-webpack-plugin": "^7.0.0"
   },
   "version": "1.0.0",
-  "description": "Horse",
-  "name": "horse",
+  "description": "Deaths at the Grand Canyon",
+  "name": "deaths-at-the-grand-canyon",
   "scripts": {
     "build": "webpack --mode=production --node-env=production",
     "build:dev": "webpack --mode=development",

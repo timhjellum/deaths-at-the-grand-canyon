@@ -1,6 +1,48 @@
 const path = require('path')
 const HtmlWebpackPlugin = require('html-webpack-plugin')
 const MiniCssExtractPlugin = require('mini-css-extract-plugin')
+const fs = require('fs')
+
+// Shared HTML partials. A page template uses one with <%= footer %>.
+// They are re-read on every build, and WatchPartials makes the dev
+// server rebuild when one is edited. Inside a partial:
+//   <!-- only:about.html --> ... <!-- /only -->  shows on that page only
+//   a link to the page being built gets aria-current="page"
+const PARTIALS = {
+	footer: path.resolve(__dirname, 'src/partials/footer.html'),
+};
+
+function renderPartial(html, page) {
+	return html
+		.replace(/^\s*<!--[\s\S]*?-->\s*/, '') // the explanatory comment at the top
+		.replace(/<!--\s*only:([\w.-]+)\s*-->([\s\S]*?)<!--\s*\/only\s*-->/g,
+			(all, only, body) => (only === page ? body : ''))
+		.replace(new RegExp('<a href="' + page.replace(/\./g, '\\.') + '"', 'g'),
+			'<a href="' + page + '" aria-current="page"');
+}
+
+// Keeps html-webpack-plugin's own template variables and adds the partials.
+function withPartials(compilation, assets, assetTags, options) {
+	const page = options.filename;
+	const partials = {};
+	for (const [name, file] of Object.entries(PARTIALS)) {
+		partials[name] = renderPartial(fs.readFileSync(file, 'utf8'), page);
+	}
+	return {
+		compilation,
+		webpackConfig: compilation.options,
+		htmlWebpackPlugin: { tags: assetTags, files: assets, options },
+		...partials,
+	};
+}
+
+class WatchPartials {
+	apply(compiler) {
+		compiler.hooks.afterCompile.tap('WatchPartials', (compilation) => {
+			Object.values(PARTIALS).forEach((file) => compilation.fileDependencies.add(file));
+		});
+	}
+}
 
 const isProduction = process.env.NODE_ENV == 'production';
 
@@ -24,19 +66,23 @@ const config = {
 		hot: true,
 	},
 	plugins: [
+		new WatchPartials(),
 		new HtmlWebpackPlugin({
 			template: 'index.html',
 			filename: 'index.html',
+			templateParameters: withPartials,
 			chunks: ['main'],
 		}),
 		new HtmlWebpackPlugin({
 			template: 'about.html',
 			filename: 'about.html',
+			templateParameters: withPartials,
 			chunks: ['pages'],
 		}),
 		new HtmlWebpackPlugin({
 			template: 'contact.html',
 			filename: 'contact.html',
+			templateParameters: withPartials,
 			chunks: ['pages'],
 		}),
 
