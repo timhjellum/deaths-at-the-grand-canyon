@@ -1,0 +1,407 @@
+/* ============ ABOUT: SAFETY & SUPPORT SECTIONS ============
+   Need rescue now?, Support Search & Rescue, Animal emergency hospitals
+   and Plan well, ported from the 14ers About page (its .sar-* / .pet-* /
+   .cg-* components). The palette is mapped onto this site's panel tokens
+   so the cards follow the day/night toggle. Scoped under .doc so these
+   rules win over the general .doc .panel prose styles in pages.less. */
+
+.doc .sar-support {
+  --sar-panel: color-mix(in srgb, var(--panel-label-color) 4%, var(--panel-background-color));
+  --sar-panel-2: color-mix(in srgb, var(--panel-label-color) 8%, var(--panel-background-color));
+  --sar-sunk: color-mix(in srgb, #000 18%, var(--panel-background-color));
+  --sar-border: var(--panel-border-color);
+  --sar-text: var(--panel-label-color);
+  --sar-muted: var(--text-color);
+  --sar-accent: var(--rust);
+  --sar-accent-hover: color-mix(in srgb, #fff 14%, var(--rust));
+  --sar-green: #66775e;
+  --sar-green-hover: #778a6d;
+  --sar-gold: #a8893f;
+  --sar-danger: #8f4537;
+  --sar-radius: 10px;
+
+  h2 {
+    border-bottom: 0;
+    padding-bottom: 0;
+    margin-bottom: 0.7rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.1;
+  }
+
+  h3 {
+    margin: 2rem 0 1rem;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: var(--sar-text);
+  }
+
+  p,
+  li {
+    max-width: none;
+  }
+
+  strong {
+    color: var(--sar-text);
+  }
+}
+
+.doc .sar-support__intro {
+  max-width: 880px;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px dashed var(--rust);
+
+  p {
+    color: var(--sar-muted);
+    line-height: 1.65;
+  }
+}
+
+.doc .sar-support .sar-support__eyebrow {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--sar-accent);
+}
+
+/* ---- cards ---- */
+.doc .sar-featured,
+.doc .sar-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 767px) {
+  .doc .sar-featured,
+  .doc .sar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.doc .sar-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1.1rem;
+  border: 1px solid var(--sar-border);
+  border-radius: var(--sar-radius);
+  background: var(--sar-panel);
+}
+
+.doc .sar-card--featured,
+.doc .pet-hotline {
+  background: linear-gradient(145deg, var(--sar-panel-2), var(--sar-panel));
+}
+
+.doc .sar-card__head {
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+  margin-bottom: 0.8rem;
+}
+
+.doc .sar-icon {
+  display: grid;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid var(--sar-border);
+  border-radius: 50%;
+  background: var(--sar-sunk);
+  color: var(--sar-accent);
+
+  svg {
+    width: 21px;
+    height: 21px;
+  }
+}
+
+.doc .sar-icon--green {
+  color: #9aab8e;
+}
+
+.doc .sar-support .sar-card__title {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.25;
+  color: var(--sar-text);
+}
+
+.doc .sar-support .sar-card__meta {
+  margin: 0.2rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--sar-muted);
+}
+
+.doc .sar-support .sar-card__body {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--sar-muted);
+}
+
+.doc .sar-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: auto 0 0.95rem;
+}
+
+.doc .sar-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--sar-border);
+  border-radius: 999px;
+  background: var(--sar-sunk);
+  font-size: 0.72rem !important;
+  line-height: 1.2 !important;
+  color: var(--sar-muted);
+}
+
+.doc .sar-tag--green {
+  border-color: #53654d;
+  color: #b7c8ab;
+}
+
+.doc .sar-tag--danger {
+  border-color: #70483c;
+  color: #d7a18f;
+}
+
+.doc .sar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: auto;
+}
+
+.doc .sar-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.38rem;
+  min-height: 38px;
+  padding: 0.58rem 0.8rem;
+  border: 1px solid var(--sar-accent);
+  border-radius: 6px;
+  background: var(--sar-accent);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff !important;
+  text-decoration: none !important;
+  transition:
+    background 0.15s,
+    border-color 0.15s,
+    transform 0.15s;
+
+  &:hover,
+  &:focus-visible {
+    background: var(--sar-accent-hover);
+    border-color: var(--sar-accent-hover);
+    transform: translateY(-1px);
+  }
+
+  svg {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+.doc .sar-btn--secondary {
+  border-color: var(--sar-border);
+  background: transparent;
+  color: var(--sar-text) !important;
+
+  &:hover,
+  &:focus-visible {
+    background: var(--sar-panel-2);
+    border-color: var(--sar-text);
+  }
+}
+
+.doc .sar-btn--green {
+  border-color: var(--sar-green);
+  background: var(--sar-green);
+
+  &:hover,
+  &:focus-visible {
+    border-color: var(--sar-green-hover);
+    background: var(--sar-green-hover);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .doc .sar-btn {
+    transition: none;
+  }
+}
+
+/* ---- Need rescue now? ---- */
+.doc .sar-emergency-callout {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  margin: 1.25rem 0 1.25rem;
+  padding: 1.15rem;
+  border-left: 5px solid var(--sar-danger);
+  border-radius: var(--sar-radius);
+  background: color-mix(in srgb, var(--sar-danger) 14%, var(--sar-panel));
+
+  h3 {
+    margin: 0 0 0.25rem;
+    font-size: 1.05rem;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+}
+
+.doc .sar-emergency-callout__number {
+  font-family: var(--font-mono);
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  font-weight: 600;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: var(--sar-text);
+}
+
+.doc .sar-support .sar-rescue-note {
+  margin: 0 0 0.5rem;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--sar-muted);
+}
+
+/* ---- Animal emergency hospitals ---- */
+.doc .pet-snake-alert,
+.doc .cg-alert {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  align-items: start;
+  margin: 1.25rem 0 1.5rem;
+  padding: 1.2rem;
+  border-radius: var(--sar-radius);
+
+  h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1.08rem;
+  }
+
+  p {
+    margin: 0 0 0.4rem;
+    font-size: 0.91rem;
+    line-height: 1.58;
+    color: var(--sar-text);
+  }
+}
+
+.doc .pet-snake-alert {
+  border-left: 5px solid var(--sar-danger);
+  background: color-mix(in srgb, var(--sar-danger) 14%, var(--sar-panel));
+}
+
+.doc .sar-support .pet-steps {
+  margin: 0.6rem 0 0;
+  padding-left: 1.15rem;
+
+  li {
+    margin-bottom: 0.3rem;
+    font-size: 0.87rem;
+    line-height: 1.55;
+    color: var(--sar-muted);
+  }
+}
+
+.doc .pet-hotlines {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 767px) {
+  .doc .pet-hotlines {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.doc .sar-support .pet-region-note {
+  margin: -0.4rem 0 1rem;
+  font-size: 0.85rem;
+  color: var(--sar-muted);
+}
+
+.doc .pet-status--after {
+  border-color: #6b5d39;
+  color: #d4c38c;
+}
+
+.doc .pet-status--call {
+  border-color: #70483c;
+  color: #d7a18f;
+}
+
+.doc .sar-support .pet-disclaimer {
+  margin-top: 1.35rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--sar-border);
+  border-radius: var(--sar-radius);
+  background: var(--sar-sunk);
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--sar-muted);
+}
+
+/* ---- Plan well ---- */
+.doc .cg-alert {
+  border-left: 5px solid var(--sar-accent);
+  background: color-mix(in srgb, var(--sar-accent) 12%, var(--sar-panel));
+}
+
+.doc .cg-card-good {
+  border-top: 3px solid var(--sar-green);
+}
+
+.doc .cg-card-caution {
+  border-top: 3px solid var(--sar-gold);
+}
+
+.doc .cg-card-danger {
+  border-top: 3px solid var(--sar-danger);
+}
+
+@media (max-width: 760px) {
+  .doc .sar-emergency-callout {
+    grid-template-columns: 1fr;
+    align-items: start;
+
+    .sar-btn {
+      width: 100%;
+    }
+  }
+  .doc .pet-snake-alert,
+  .doc .cg-alert {
+    grid-template-columns: 1fr;
+  }
+  .doc .sar-card {
+    padding: 1rem;
+  }
+}

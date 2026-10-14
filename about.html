@@ -37,21 +37,101 @@
         <%= header %>
         <div class="wrap doc-wrap">
 
-<main class="doc">
-            <header class="doc-head">
-                <a class="back" href="index.html">&larr; Back to the register</a>
-                <h1>About this <em>project</em></h1>
-                <p class="lede">What the register covers, where the records come from, and what it can't tell you yet.</p>
-            </header>
+            <div class="about-layout">
+            <main class="doc doc--about">
 
-            <section class="panel">
-                <h2>What this is</h2>
+            <section class="panel" id="this-project" aria-labelledby="this-project-title">
+                <h2 id="this-project-title">This project</h2>
                 <p>Deaths at the Grand Canyon is a research register of reported fatalities inside Grand Canyon National Park, from 1919 to the present. It pulls together records that are otherwise scattered across a historical map compilation, the National Park Service's mortality data, park news releases, and press reports.</p>
                 <p class="callout">It is an incomplete register, not a verified census of every death, and not a confirmed count of unique people.</p>
             </section>
 
-            <section class="panel">
-                <h2>How to read the log</h2>
+            <section class="panel sar-support sar-rescue-now" id="rescue-now" aria-labelledby="rescue-now-title">
+                <div class="sar-support__intro">
+                    <p class="sar-support__eyebrow">Grand Canyon emergency contacts</p>
+                    <h2 id="rescue-now-title">Need rescue now?</h2>
+                    <p>Search and rescue inside Grand Canyon National Park is run by National Park Service rangers. For any emergency, call <strong>911</strong> first and tell the dispatcher where you are (trail, landmark or river mile, and coordinates if you have them), what happened, and how many people are in your group. From a hotel room in the park, dial <strong>9-911</strong>.</p>
+                </div>
+
+                <div class="sar-emergency-callout" role="note" aria-label="Emergency: call 911">
+                    <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+                    <div>
+                        <div class="sar-emergency-callout__number">911</div>
+                        <h3>For an active emergency</h3>
+                        <p>Call 911. If you can't get through, the park's 24-hour emergency line is <strong>(928) 638-7805</strong>.</p>
+                    </div>
+                    <a class="sar-btn" href="tel:911">Call 911</a>
+                </div>
+
+                <p class="sar-rescue-note"><strong>Below the rim, plan to rescue yourself.</strong> Cell service is limited or missing in most of the inner canyon, and the park warns that help may be delayed because rangers may already be on other calls. Carry enough water, food and first aid to wait, and a satellite messenger if you have one.</p>
+
+                <h3>Park and local contacts</h3>
+                <div class="sar-grid">
+                    <article class="sar-card sar-rescue-card">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.6 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Grand Canyon 24-hour emergency line</h4>
+                                <p class="sar-card__meta">National Park Service dispatch</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body"><strong>(928) 638-7805</strong><br>The park’s 24-hour emergency number. Use it if 911 doesn’t connect, or to report an overdue hiker.</p>
+                        
+                        <div class="sar-actions"><a class="sar-btn" href="tel:+19286387805">Call (928) 638-7805</a></div>
+                    </article>
+                    <article class="sar-card sar-rescue-card">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2a2 2 0 0 0-2 2v5H4a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h5v5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-5h5a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-5V4a2 2 0 0 0-2-2z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Grand Canyon Clinic</h4>
+                                <p class="sar-card__meta">South Rim • urgent care, not an emergency room</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body"><strong>(928) 638-2551</strong><br>Open daily 9 am to 6 pm from Memorial Day to Labor Day, and weekdays 8 am to 5 pm the rest of the year.</p>
+                        
+                        <div class="sar-actions"><a class="sar-btn" href="tel:+19286382551">Call the clinic</a></div>
+                    </article>
+                    <article class="sar-card sar-rescue-card">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.1 4.6a2 2 0 0 0-1.8 0L8.6 6.4a2 2 0 0 1-1.8 0L3.4 4.7A1 1 0 0 0 2 5.6v12.8a1 1 0 0 0 .6.9l4.2 2.1a2 2 0 0 0 1.8 0l3.7-1.8a2 2 0 0 1 1.8 0l4.2 2.1a1 1 0 0 0 1.4-.9V6a1 1 0 0 0-.6-.9z"/><path d="M15 5.8v15M9 3.2v15"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Backcountry Information Center</h4>
+                                <p class="sar-card__meta">Non-emergency • trip planning and trail conditions</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body"><strong>(928) 638-7875</strong><br>Questions about hiking plans, water sources and permits, weekdays 1 to 5 pm (Arizona time).</p>
+                        
+                        <div class="sar-actions"><a class="sar-btn" href="tel:+19286387875">Call the BIC</a><a class="sar-btn sar-btn--secondary" href="https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm" target="_blank" rel="noopener noreferrer">Backcountry permits</a></div>
+                    </article>
+                    <article class="sar-card sar-rescue-card">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.6 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Coconino County Sheriff’s Office</h4>
+                                <p class="sar-card__meta">Outside the park boundary • non-emergency</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body"><strong>(928) 226-5089</strong><br>The sheriff coordinates search and rescue on county land around the park, such as the Kaibab National Forest. In an emergency, call 911.</p>
+                        
+                        <div class="sar-actions"><a class="sar-btn" href="tel:+19282265089">Call (928) 226-5089</a></div>
+                    </article>
+                    <article class="sar-card sar-rescue-card">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 7 9 3 5 7l4 4"/><path d="m17 11 4 4-4 4-4-4"/><path d="m8 12 4 4 6-6-4-4Z"/><path d="m16 8 3-3"/><path d="M9 21a6 6 0 0 0-6-6"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Backcountry &amp; River Alerts</h4>
+                                <p class="sar-card__meta">Free alerts for satellite messengers and phones</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body">Text <strong>GCRIVERALERTS</strong> to <strong>(928) 707-7842</strong> before your trip for flash flood, extreme weather and other hazard alerts. Wait for the confirmation text; without it, you are not subscribed.</p>
+                        
+                        <div class="sar-actions"><a class="sar-btn" href="sms:+19287077842?&amp;body=GCRIVERALERTS">Sign up by text</a><a class="sar-btn sar-btn--secondary" href="https://www.nps.gov/grca/planyourvisit/backcountry-river-emergency-alerts.htm" target="_blank" rel="noopener noreferrer">How it works</a></div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="panel" id="reading-the-log" aria-labelledby="reading-the-log-title">
+                <h2 id="reading-the-log-title">How to read the log</h2>
                 <ul>
                     <li><strong>One row per person.</strong> Each row is a named person, or an unnamed victim a source counts but doesn't name. People who died in the same event share an incident, and the log groups them.</li>
                     <li><strong>Blank means unknown.</strong> A missing month, day, or age means the source didn't give it. Sex is recorded only when a source states it; names are never used to guess.</li>
@@ -60,8 +140,8 @@
                 </ul>
             </section>
 
-            <section class="panel">
-                <h2>Cause categories</h2>
+            <section class="panel" id="cause-categories" aria-labelledby="cause-categories-title">
+                <h2 id="cause-categories-title">Cause categories</h2>
                 <dl>
                     <dt>Aircraft / vehicle</dt><dd>Plane, helicopter, and motor vehicle crashes, including the 1956 midair collision.</dd>
                     <dt>Fall</dt><dd>Accidental falls from the rim, trails, or cliffs.</dd>
@@ -75,8 +155,8 @@
                 </dl>
             </section>
 
-            <section class="panel">
-                <h2>Sources</h2>
+            <section class="panel" id="sources" aria-labelledby="sources-title">
+                <h2 id="sources-title">Sources</h2>
                 <dl>
                     <dt>Historical</dt><dd>Most pre-2007 records come from Kenneth Field's historical map of Grand Canyon deaths. Its newspaper and archive citations are treated as leads, not as documents reviewed here, and these entries still need independent verification. Map points are approximate, and some names in the map are misspelled.</dd>
                     <dt>NPS record</dt><dd>Rows from the National Park Service's released mortality workbook (2007 onward). These are anonymous and use age ranges. Where one looks like it matches a named record, the match is a candidate, not a confirmed identification.</dd>
@@ -85,8 +165,8 @@
                 <p style="margin-top:14px">The names of all 128 victims of the 1956 midair collision come from the family memorial lists for United Flight 718 and TWA Flight 2. Those lists give names only, so ages and sex are left blank.</p>
             </section>
 
-            <section class="panel">
-                <h2>Known gaps</h2>
+            <section class="panel" id="known-gaps" aria-labelledby="known-gaps-title">
+                <h2 id="known-gaps-title">Known gaps</h2>
                 <ul>
                     <li><strong>1919–2006.</strong> The historical map focuses on non-natural deaths. Natural and medical deaths, employee and resident deaths, and older archival cases are not comprehensively covered.</li>
                     <li><strong>2007 onward.</strong> Before 2014 the NPS data concentrated on unintentional deaths. Data from 2020 on is provisional, and some source rows may duplicate one another.</li>
@@ -97,11 +177,308 @@
                 <p>Cases just outside the park, cases with uncertain boundaries or years, and possible duplicates are held in a separate review list. They are left out of this log until they're resolved, not discarded.</p>
             </section>
 
-            <section class="panel">
-                <h2>Corrections</h2>
+            <section class="panel" id="corrections" aria-labelledby="corrections-title">
+                <h2 id="corrections-title">Corrections</h2>
                 <p>If you have a correction, a better source, or information about someone listed here, please <a href="contact.html">get in touch</a>. Identities and exact ages are added only when a source supports them.</p>
             </section>
-        </main>
+            <section class="panel sar-support" id="support-sar" aria-labelledby="support-sar-title">
+                <div class="sar-support__intro">
+                    <p class="sar-support__eyebrow">Give back to the teams who answer the call</p>
+                    <h2 id="support-sar-title">Support Grand Canyon Search &amp; Rescue</h2>
+                    <p>Park rangers respond to about 310 search and rescue incidents a year, from heat illness on the corridor trails to swiftwater and high-angle rescues. Much of their training and equipment, and the volunteer Preventive Search and Rescue program, is paid for by donations through Grand Canyon Conservancy, the park's official nonprofit partner.</p>
+                </div>
+
+                <div class="sar-featured">
+                    <article class="sar-card sar-card--featured">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></svg></span>
+                            <div>
+                                <h3 class="sar-card__title">Search and Rescue (SAR)</h3>
+                                <p class="sar-card__meta">Grand Canyon Conservancy • 501(c)(3) • EIN 86-0179548</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body">Funds rescue boats and motors, training in high-angle, aviation and swiftwater rescue, and stress-relief support for rescuers and families. Gifts can also go to the Chenoa Nickerson Memorial Fund, named for a hiker who died in the August 2024 Havasu Creek flash flood.</p>
+                        <div class="sar-tags"><span class="sar-tag">Rescue equipment</span><span class="sar-tag">Training</span><span class="sar-tag">Tax-deductible</span></div>
+                        <div class="sar-actions"><a class="sar-btn" href="https://www.grandcanyon.org/protect-grand-canyon/projects/search-and-rescue-sar" target="_blank" rel="noopener noreferrer">Donate to SAR</a><a class="sar-btn sar-btn--secondary" href="https://www.grandcanyon.org/" target="_blank" rel="noopener noreferrer">Grand Canyon Conservancy</a></div>
+                    </article>
+                    <article class="sar-card sar-card--featured">
+                        <div class="sar-card__head">
+                            <span class="sar-icon sar-icon--green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.6 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span>
+                            <div>
+                                <h3 class="sar-card__title">Preventive Search and Rescue (PSAR)</h3>
+                                <p class="sar-card__meta">Mostly volunteer • on the corridor trails</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body">PSAR volunteers stop hikers on the trail to check water, distance and readiness, and encourage people to turn around before they get into trouble. In 2025 they made <strong>140,362</strong> visitor contacts, <strong>18,400</strong> preventive actions and <strong>444</strong> hiker assists.</p>
+                        <div class="sar-tags"><span class="sar-tag sar-tag--green">Prevention</span><span class="sar-tag">Volunteers</span><span class="sar-tag">Tax-deductible</span></div>
+                        <div class="sar-actions"><a class="sar-btn sar-btn--green" href="https://www.grandcanyon.org/protect-grand-canyon/projects/preventive-search-and-rescue-psar" target="_blank" rel="noopener noreferrer">Donate to PSAR</a></div>
+                    </article>
+                </div>
+
+                <h3>Outside the park</h3>
+                <div class="sar-grid">
+                    <article class="sar-card">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.6 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Coconino County Sheriff’s Search and Rescue</h4>
+                                <p class="sar-card__meta">Flagstaff Unit • 501(c)(3) • EIN 94-2385592</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body">Volunteer search and rescue for Coconino County, which surrounds most of the park. Ask the Sheriff’s Office volunteer program about joining or supporting the team: (928) 226-5050.</p>
+                        
+                        <div class="sar-actions"><a class="sar-btn" href="https://www.coconino.az.gov/357" target="_blank" rel="noopener noreferrer">Volunteer program</a><a class="sar-btn sar-btn--secondary" href="https://www.charitynavigator.org/ein/942385592" target="_blank" rel="noopener noreferrer">Charity profile</a></div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="panel sar-support pet-emergency" id="pet-emergency" aria-labelledby="pet-emergency-title">
+                <div class="sar-support__intro">
+                    <p class="sar-support__eyebrow">Pet emergency resources near the canyon</p>
+                    <h2 id="pet-emergency-title">Animal emergency hospitals</h2>
+                    <p>Pets are allowed on leash (6 feet or shorter) on the rim trails and in developed areas, but not on trails below the rim; only service animals may go there. Hot pavement, heat in parked cars, wildlife and rattlesnakes are the main dangers. There is no emergency vet in the park: the nearest is in Flagstaff, about 80 miles from the South Rim.</p>
+                </div>
+
+                <div class="pet-snake-alert" role="note" aria-label="Rattlesnake bite emergency guidance">
+                    <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.7 18-8-14a2 2 0 0 0-3.4 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
+                    <div>
+                        <h3>Rattlesnake bite: get a photo of the snake</h3>
+                        <p>Rattlesnakes, including the Grand Canyon rattlesnake, live along the rims and in the canyon. Their venoms differ, so identifying the snake matters for treatment.</p>
+                        <ul class="pet-steps">
+                            <li>If it's safe, take a photo of the snake from a distance. Don't approach, catch or kill it.</li>
+                            <li>Call the nearest emergency vet as you leave, ask whether they have rattlesnake antivenom in stock, and send them the photo. If they don't have it, ask where to go.</li>
+                            <li>Keep your pet quiet and carry it if you safely can. Don't cut the bite, try to suck out venom, or use a tourniquet.</li>
+                            <li>Don't wait for a callback before driving.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Animal poison hotlines</h3>
+                <div class="pet-hotlines">
+                    <article class="sar-card pet-hotline">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">ASPCA Animal Poison Control Center</h4>
+                                <p class="sar-card__meta">24/7/365 • consultation fee may apply</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body"><strong>(888) 426-4435</strong><br>For suspected poisoning or toxic exposure.</p>
+                        
+                        <div class="sar-actions"><a class="sar-btn" href="tel:+18884264435">Call poison control</a><a class="sar-btn sar-btn--secondary" href="https://www.aspca.org/pet-care/aspca-poison-control" target="_blank" rel="noopener noreferrer">Website</a></div>
+                    </article>
+                    <article class="sar-card pet-hotline">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Pet Poison Helpline</h4>
+                                <p class="sar-card__meta">24/7 • incident fee applies</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body"><strong>(855) 764-7661</strong><br>Help with poisonings from medications, plants, chemicals and other exposures.</p>
+                        
+                        <div class="sar-actions"><a class="sar-btn" href="tel:+18557647661">Call the helpline</a><a class="sar-btn sar-btn--secondary" href="https://www.petpoisonhelpline.com/" target="_blank" rel="noopener noreferrer">Website</a></div>
+                    </article>
+                </div>
+
+                <h3>In and around the park</h3>
+                <p class="pet-region-note">Call before driving. Hours and staffing change, and listings can be out of date.</p>
+                <div class="sar-grid">
+                    <article class="sar-card pet-card">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2a2 2 0 0 0-2 2v5H4a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h5v5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-5h5a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-5V4a2 2 0 0 0-2-2z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Veterinary Emergency &amp; Specialty Center of Northern Arizona</h4>
+                                <p class="sar-card__meta">Flagstaff • nearest emergency hospital</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body"><strong>(928) 779-5522</strong><br>1110 E Route 66, Flagstaff. Emergency care on weekday evenings and overnight, and around the clock at weekends; daytime hours vary.</p>
+                        <div class="sar-tags"><span class="sar-tag pet-status--after">After hours &amp; weekends</span></div>
+                        <div class="sar-actions"><a class="sar-btn" href="tel:+19287795522">Call (928) 779-5522</a><a class="sar-btn sar-btn--secondary" href="https://www.nazpetemergency.com/" target="_blank" rel="noopener noreferrer">Website</a></div>
+                    </article>
+                    <article class="sar-card pet-card">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.8 1.2 1.5 1.5 0 0 0-1.4-1.1 3.5 3.5 0 0 1 0-7z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Grand Canyon Kennel</h4>
+                                <p class="sar-card__meta">South Rim, near Maswik Lodge • boarding, not a vet</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body"><strong>(928) 638-0534</strong><br>Day and overnight boarding for dogs and cats while you hike below the rim, daily 7:30 am to 5 pm. Reservations recommended; proof of vaccinations required.</p>
+                        <div class="sar-tags"><span class="sar-tag">Boarding</span></div>
+                        <div class="sar-actions"><a class="sar-btn" href="tel:+19286380534">Call the kennel</a><a class="sar-btn sar-btn--secondary" href="https://www.nps.gov/grca/planyourvisit/pets.htm" target="_blank" rel="noopener noreferrer">Pets in the park</a></div>
+                    </article>
+                    <article class="sar-card pet-card">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2a2 2 0 0 0-2 2v5H4a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h5v5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-5h5a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-5V4a2 2 0 0 0-2-2z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Williams Veterinary Wellness</h4>
+                                <p class="sar-card__meta">Williams • about 60 miles from the South Rim</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body"><strong>(928) 635-5392</strong><br>122 S 3rd St, Williams. Weekdays 8 am to 5 pm.</p>
+                        <div class="sar-tags"><span class="sar-tag pet-status--call">Weekdays only</span></div>
+                        <div class="sar-actions"><a class="sar-btn" href="tel:+19286355392">Call (928) 635-5392</a></div>
+                    </article>
+                    <article class="sar-card pet-card">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2a2 2 0 0 0-2 2v5H4a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h5v5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-5h5a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-5V4a2 2 0 0 0-2-2z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Kanab Veterinary Hospital</h4>
+                                <p class="sar-card__meta">Kanab, Utah • closest to the North Rim</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body"><strong>(435) 644-2400</strong><br>6676 E Highway 89, Kanab. Weekdays 8 am to 5 pm.</p>
+                        <div class="sar-tags"><span class="sar-tag pet-status--call">Weekdays only</span></div>
+                        <div class="sar-actions"><a class="sar-btn" href="tel:+14356442400">Call (435) 644-2400</a><a class="sar-btn sar-btn--secondary" href="https://www.kanabvet.com/" target="_blank" rel="noopener noreferrer">Website</a></div>
+                    </article>
+                </div>
+                <p class="pet-disclaimer">Clinic details are from the clinics' websites and veterinary directories as of October 2026. They are a starting point, not an endorsement. Confirm hours and services by phone.</p>
+            </section>
+
+            <section class="panel sar-support climber-guide" id="plan-well" aria-labelledby="plan-well-title">
+                <div class="sar-support__intro">
+                    <p class="sar-support__eyebrow">Grand Canyon hiking resources</p>
+                    <h2 id="plan-well-title">Plan well. Hike within your limits. Come home.</h2>
+                    <p>The Grand Canyon is an upside-down mountain: the easy part comes first, and the hard part, the climb out, comes when you are hot and tired. More than 300 people are rescued from the canyon every year. Since 2007, falls and cardiac or heat-related deaths make up nearly a third of the deaths recorded here.</p>
+                </div>
+
+                <div class="cg-alert" role="note">
+                    <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.7 18-8-14a2 2 0 0 0-3.4 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>
+                    <div>
+                        <h3>Turning around is a good decision.</h3>
+                        <p><strong>Before every hike:</strong> check the forecast and trail conditions, know where you can refill water, tell someone your route and when you'll be back, and carry enough to cope with an unexpected delay. In the park's words: if you have doubts about your ability to hike safely in the Grand Canyon, don't attempt it.</p>
+                    </div>
+                </div>
+
+                <h3>Best practices</h3>
+                <div class="sar-grid">
+                    <article class="sar-card cg-card-good">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Stay out of the midday heat</h4>
+                                <p class="sar-card__meta">Avoid hiking 10 am to 4 pm • especially May to September</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body">Inner-canyon temperatures can pass <strong>110°F (43°C)</strong> in summer. The park says hiking between 10 am and 4 pm is the most common cause of heat-related illness. Start before dawn, rest in shade through the afternoon, and finish in the evening.</p>
+                        <div class="sar-tags"><span class="sar-tag sar-tag--green">Start early</span><span class="sar-tag sar-tag--danger">10 am–4 pm</span></div>
+                        <div class="sar-actions"><a class="sar-btn" href="https://www.nps.gov/grca/planyourvisit/hike-smart.htm" target="_blank" rel="noopener noreferrer">Hike Smart</a></div>
+                    </article>
+                    <article class="sar-card cg-card-good">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Don’t go rim to river and back in a day</h4>
+                                <p class="sar-card__meta">Long distance • big temperature change • about 5,000 ft each way</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body">The park advises against it, especially in summer. A round trip on the North Kaibab Trail is 28 miles with almost 6,000 feet of descent. If you want to reach the river, plan an overnight trip with a backcountry permit.</p>
+                        <div class="sar-tags"><span class="sar-tag">Overnight permit</span></div>
+                        <div class="sar-actions"><a class="sar-btn" href="https://www.nps.gov/grca/planyourvisit/backcountry-permit.htm" target="_blank" rel="noopener noreferrer">Backcountry permits</a></div>
+                    </article>
+                    <article class="sar-card cg-card-good">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Budget twice as long for the climb out</h4>
+                                <p class="sar-card__meta">Down is quick • up is slow</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body">Every step down means about twice the work coming back up; the hike out can take twice as long or longer. Turn around early, before you have used half your water, time or energy.</p>
+                        <div class="sar-tags"><span class="sar-tag sar-tag--green">Turn around early</span></div>
+                        
+                    </article>
+                    <article class="sar-card cg-card-good">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Eat and drink: salt as well as water</h4>
+                                <p class="sar-card__meta">Drink when thirsty • eat salty snacks often</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body">Eat about double your usual carbohydrates and salty foods. Don’t force fluids: drinking too much plain water can cause <strong>hyponatremia</strong>, a dangerous electrolyte imbalance. Warning signs include vomiting, headache, confusion and unsteady walking.</p>
+                        <div class="sar-tags"><span class="sar-tag">Salty snacks</span><span class="sar-tag sar-tag--danger">Avoid overdrinking</span></div>
+                        
+                    </article>
+                    <article class="sar-card cg-card-good">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Know where the water is</h4>
+                                <p class="sar-card__meta">Seasonal taps • pipeline breaks • no water on South Kaibab</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body">Water on the Bright Angel Trail is seasonal and can be cut off by pipeline breaks, and the South Kaibab Trail has no water and little shade. Check current water availability at the Backcountry Information Center before you go.</p>
+                        <div class="sar-tags"><span class="sar-tag">Check before you go</span></div>
+                        <div class="sar-actions"><a class="sar-btn" href="https://www.nps.gov/grca/planyourvisit/day-hiking.htm" target="_blank" rel="noopener noreferrer">Day hiking guide</a></div>
+                    </article>
+                    <article class="sar-card cg-card-good">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.3A7 7 0 1 1 15.7 8h1.8a4.5 4.5 0 0 1 2.5 8.2"/><path d="m13 12-3 5h4l-3 5"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Watch the sky</h4>
+                                <p class="sar-card__meta">Lightning • flash floods • rockfall</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body">Summer storms bring lightning, rockfall and flash floods, which can reach you from storms you can’t see. Stay away from the rim edge and lone trees in a storm, keep out of narrow drainages when rain threatens, and sign up for Backcountry &amp; River Alerts.</p>
+                        <div class="sar-tags"><span class="sar-tag sar-tag--danger">Flash floods</span><span class="sar-tag">Alerts by text</span></div>
+                        <div class="sar-actions"><a class="sar-btn" href="https://www.weather.gov/fgz/" target="_blank" rel="noopener noreferrer">Flagstaff forecast</a></div>
+                    </article>
+                    <article class="sar-card cg-card-good">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 7 9 3 5 7l4 4"/><path d="m17 11 4 4-4 4-4-4"/><path d="m8 12 4 4 6-6-4-4Z"/><path d="m16 8 3-3"/><path d="M9 21a6 6 0 0 0-6-6"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Leave a plan and carry a way to call</h4>
+                                <p class="sar-card__meta">Check in • check out • satellite messenger</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body">Give someone your route and return time, and tell them to call the park’s 24-hour line, (928) 638-7805, or 911 if you’re overdue. Below the rim, a satellite messenger or satellite-capable phone may be your only way to call for help.</p>
+                        <div class="sar-tags"><span class="sar-tag">Itinerary</span><span class="sar-tag">Satellite messenger</span></div>
+                        <div class="sar-actions"><a class="sar-btn" href="https://www.nps.gov/grca/planyourvisit/upload/Hiker_Information_Sheet.pdf" target="_blank" rel="noopener noreferrer">Hiker information sheet</a></div>
+                    </article>
+                    <article class="sar-card cg-card-caution">
+                        <div class="sar-card__head">
+                            <span class="sar-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg></span>
+                            <div>
+                                <h4 class="sar-card__title">Ice in winter</h4>
+                                <p class="sar-card__meta">Upper trails • winter and early spring</p>
+                            </div>
+                        </div>
+                        <p class="sar-card__body">The upper sections of the Bright Angel and South Kaibab trails can be extremely icy in winter and early spring. Wear traction devices and check trail conditions before you start.</p>
+                        <div class="sar-tags"><span class="sar-tag">Traction</span></div>
+                        
+                    </article>
+                </div>
+            </section>
+            </main>
+
+            <aside class="about-toc" aria-label="On this page">
+                <div class="toc-container">
+                    <nav>
+                        <div class="toc-head">
+                            <p class="toc-label">Contents</p>
+                            <span class="toc-pct" aria-hidden="true">0%</span>
+                        </div>
+                        <div class="toc-body">
+                            <div class="toc-track" aria-hidden="true"><div class="toc-path"></div></div>
+                            <ol class="toc-list">
+                            <li><a href="#this-project">This project</a></li>
+                            <li><a href="#rescue-now">Need rescue now?</a></li>
+                            <li><a href="#reading-the-log">How to read the log</a></li>
+                            <li><a href="#cause-categories">Cause categories</a></li>
+                            <li><a href="#sources">Sources</a></li>
+                            <li><a href="#known-gaps">Known gaps</a></li>
+                            <li><a href="#corrections">Corrections</a></li>
+                            <li><a href="#support-sar">Support Grand Canyon Search &amp; Rescue</a></li>
+                            <li><a href="#pet-emergency">Animal emergency hospitals</a></li>
+                            <li><a href="#plan-well">Plan well. Hike within your limits.</a></li>
+                            </ol>
+                        </div>
+                    </nav>
+                </div>
+            </aside>
+            </div>
 
             <%= footer %>
         </div>
