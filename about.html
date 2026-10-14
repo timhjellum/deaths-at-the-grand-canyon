@@ -8,7 +8,8 @@
     <meta name="description" content="Scope, sources, and limits of the Deaths at the Grand Canyon register: what it covers, how records are categorized, and where the gaps are." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://deaths-at-the-grand-canyon.netlify.app/about.html" />
-    <meta name="theme-color" content="#1f1612" />
+    <meta name="theme-color" content="#EFECE3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1B1D18" media="(prefers-color-scheme: dark)" />
 
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -27,16 +28,14 @@
 </head>
 
 <body class="doc-page doc-page--about">
-<label class="day-night">
-  <input type="checkbox" checked />
-  <div></div>
-</label>
+    <label class="day-night">
+        <input type="checkbox" checked />
+        <div></div>
+    </label>
 
-<header class="hero doc-hero">
-  <a href="index.html" aria-label="Deaths at the Grand Canyon: back to the register">
-    <img src="/grand-canyon.png" alt="Deaths at the Grand Canyon" />
-  </a>
-</header>
+    <div class="page-shell">
+        <%= header %>
+        <div class="wrap doc-wrap">
 
 <main class="doc">
             <header class="doc-head">
@@ -102,10 +101,11 @@
                 <h2>Corrections</h2>
                 <p>If you have a correction, a better source, or information about someone listed here, please <a href="contact.html">get in touch</a>. Identities and exact ages are added only when a source supports them.</p>
             </section>
+        </main>
 
             <%= footer %>
-        
-</main>
+        </div>
+    </div>
 </body>
 
 </html>

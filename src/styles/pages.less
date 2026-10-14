@@ -2,30 +2,18 @@
    Content pages built on the register's styles (panels, colours,
    canyon backdrop, day/night toggle). Only loaded by pages.js. */
 
-.doc-hero {
-  height: auto;
-  max-width: var(--max-page-width);
+/* Same page-shell, header partial and footer partial as the register.
+   There's no decade sidebar here, so the content column spans the
+   whole shell instead of sitting in the sidebar's right-hand column. */
+.doc-page .page-shell .wrap {
+  grid-column: 1 / -1;
   margin: 0 auto;
-  padding: 16px 16px 0;
-
-  a {
-    display: inline-block;
-    transition: transform 0.2s ease;
-    &:hover {
-      transform: translateY(-2px);
-    }
-  }
-  img {
-    display: block;
-    width: 120px;
-    height: auto;
-  }
 }
 
 .doc {
   max-width: 780px;
   margin: 0 auto;
-  padding: 8px 16px 64px;
+  padding: 8px 0 0;
 
   &.doc--narrow {
     max-width: 640px;
@@ -284,8 +272,5 @@
     dd {
       margin-bottom: 10px;
     }
-  }
-  .doc-hero img {
-    width: 92px;
   }
 }

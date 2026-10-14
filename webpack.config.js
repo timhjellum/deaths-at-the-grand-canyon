@@ -9,6 +9,7 @@ const fs = require('fs')
 //   <!-- only:about.html --> ... <!-- /only -->  shows on that page only
 //   a link to the page being built gets aria-current="page"
 const PARTIALS = {
+	header: path.resolve(__dirname, 'src/partials/header.html'),
 	footer: path.resolve(__dirname, 'src/partials/footer.html'),
 };
 

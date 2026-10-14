@@ -7,7 +7,8 @@
     <title>Contact — Deaths at the Grand Canyon</title>
     <meta name="description" content="Send a correction, a source, or a question about the Deaths at the Grand Canyon register." />
     <meta name="robots" content="noindex" />
-    <meta name="theme-color" content="#1f1612" />
+    <meta name="theme-color" content="#EFECE3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1B1D18" media="(prefers-color-scheme: dark)" />
 
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -26,16 +27,14 @@
 </head>
 
 <body class="doc-page doc-page--contact">
-<label class="day-night">
-  <input type="checkbox" checked />
-  <div></div>
-</label>
+    <label class="day-night">
+        <input type="checkbox" checked />
+        <div></div>
+    </label>
 
-<header class="hero doc-hero">
-  <a href="index.html" aria-label="Deaths at the Grand Canyon: back to the register">
-    <img src="/grand-canyon.png" alt="Deaths at the Grand Canyon" />
-  </a>
-</header>
+    <div class="page-shell">
+        <%= header %>
+        <div class="wrap doc-wrap">
 
 <main class="doc doc--narrow" id="doc">
             <header class="doc-head">
@@ -83,10 +82,11 @@
                     <p>Corrections are checked against the cited sources before the register is updated. <a href="index.html">Return to the register</a>.</p>
                 </div>
             </section>
+        </main>
 
             <%= footer %>
-        
-</main>
+        </div>
+    </div>
 </body>
 
 </html>
