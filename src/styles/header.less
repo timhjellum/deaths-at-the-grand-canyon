@@ -95,3 +95,21 @@ align-items: center;
 	//  grid-column: 1 / span 2;
 	//}
 }
+
+/* Site title in the header (src/partials/header.html) is the page's h1;
+   these rules keep it looking exactly like the old <div> title. */
+.hero > h1.hero-title {
+	grid-row: 1;
+	grid-column: 2;
+	margin: 0;
+	font-size: 4vw;
+	font-weight: inherit;
+	line-height: inherit;
+	letter-spacing: inherit;
+	text-transform: none;
+	color: white;
+	font-family: var(--font-display); // Newsreader
+	font-optical-sizing: auto;
+	font-style: normal;
+	font-variation-settings: "wdth" 100;
+}

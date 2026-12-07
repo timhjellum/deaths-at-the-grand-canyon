@@ -1,4 +1,12 @@
 {
+  "name": "Deaths at the Grand Canyon",
+  "short_name": "GC Deaths",
+  "description": "A sourced record of fatalities at Grand Canyon National Park, 1919 to present.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#EFECE3",
+  "theme_color": "#1B1D18",
   "icons": [
     {
       "src": "/icon-192.png",
